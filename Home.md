@@ -4,13 +4,13 @@ Welcome to the ocrd_all wiki!
 
 ### Hosts used for tests
 
+#### digi
+
+Virtual machine, Intel(R) Xeon(R) CPU E5-2609 0 @ 2.40GHz, 6 cores, 12 GiB RAM
+
 #### ub-backup
 
 Server, Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz, 16 cores / 32 threads, 65 GiB RAM
-
-#### digi
-
-Server, 
 
 ### Build time
 
@@ -32,6 +32,36 @@ _Fibel oder erstes Lesebuch für Elementarschulen_. 1860. Fraktur und Schreibsch
 Tested 2020-01-23 on ub-backup with ocrd-make, not successful.
 
 ### urn:nbn:de:bsz:180-digad-8419
+
+172 pages processed on digi, failed because of regression:
+
+<pre>
+processor                t m:s
+olena-binarize            16:39
+olena-binarize            17:45
+cis-ocropy-denoise         2:08
+tesserocr-deskew        aborted
+total                     36:32
+</pre>
+
+172 pages processed on digi:
+
+<pre>
+processor                t m:s
+olena-binarize            16:00
+olena-binarize            17:12
+cis-ocropy-denoise         2:00
+tesserocr-deskew           6:09
+tesserocr-segment-region   3:30
+segment-repair             0:10
+cis-ocropy-deskew          8:05
+cis-ocropy-clip            1:35
+tesserocr-segment-line     3:11
+tesserocr-recognize       27:06
+fileformat-transform      10:57
+fileformat-transform       9:07
+total                    105:02
+</pre>
 
 172 pages processed on ub-backup, failed because of regression:
 
