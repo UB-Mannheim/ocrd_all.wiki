@@ -242,4 +242,8 @@ total                     62:45
 processor                t m:s
 olena-binarize            13:07
 anybaseocr-crop            4:33
+olena-binarize            15:53
+cis-ocropy-denoise         2:56
+tesserocr-deskew           7:47
+tesserocr-segment-region aborted
 </pre>
