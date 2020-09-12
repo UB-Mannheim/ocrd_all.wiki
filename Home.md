@@ -6,7 +6,7 @@ Welcome to the ocrd_all wiki!
 
 #### bss11
 
-PC, Intel(R) Core(TM) i5-8500T CPU @ 2.10GHz, 16 GiB RAM, Debian bullseye
+PC, Intel(R) Core(TM) i5-8500T CPU @ 2.10GHz, 3 cores / 6 threads, 16 GiB RAM, Debian bullseye
 
 #### digi
 
@@ -234,4 +234,12 @@ cis-ocropy-denoise         4:37
 tesserocr-deskew           9:30
 tesserocr-segment-region aborted
 total                     62:45
+</pre>
+
+242 pages processed on bss11:
+
+<pre>
+processor                t m:s
+olena-binarize            13:07
+anybaseocr-crop            4:33
 </pre>
