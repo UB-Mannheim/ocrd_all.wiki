@@ -75,3 +75,19 @@ total                     39:52
 </pre>
 
 ### urn:nbn:de:bsz:180-digad-35210
+
+Münster, Sebastian. _Der Horologien Oder Sonnen vhren Künstliche Beschreibung_. Basel 1579
+https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-35210
+
+242 pages processed:
+
+<pre>
+processor                t m:s
+olena-binarize            20:29
+anybaseocr-crop            6:20
+olena-binarize            21:49
+cis-ocropy-denoise         4:37
+tesserocr-deskew           9:30
+tesserocr-segment-region aborted
+total                     62:45
+</pre>
