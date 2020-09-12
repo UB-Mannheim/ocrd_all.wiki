@@ -43,7 +43,7 @@ OCR-D-SEG-LINE -O OCR-D-OCR-TESS -P model Fraktur_50000000.334_450937' 'fileform
 
 First test aborted in tesserocr-deskew. Passed after fixing software regressions.
 
-129 pages processed with fixed processors:
+129 pages processed on ub-backup with fixed processors:
 
 <pre>
 processor                t m:s
@@ -64,7 +64,7 @@ total                     33:24
 Melanchthon, Philipp. _Philips Melanchtho[n] anweisung in die warhafftig haylig geschrifft gottes, allen Christglaubigen menschen ser dienstlich_. Augsburg 1523
 https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977
 
-328 pages processed:
+328 pages processed on ub-backup:
 
 <pre>
 processor                t m:s
@@ -79,7 +79,7 @@ total                     39:52
 Münster, Sebastian. _Der Horologien Oder Sonnen vhren Künstliche Beschreibung_. Basel 1579
 https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-35210
 
-242 pages processed:
+242 pages processed on ub-backup, failed because of regression:
 
 <pre>
 processor                t m:s
