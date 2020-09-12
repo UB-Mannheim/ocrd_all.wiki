@@ -18,15 +18,46 @@ Duration of single threaded build `make all`.
 
 <table>
 <th>make all<td>host</td><td>date</td><td>duration</td></th>
+<tr><td></td><td>ub-backup</td><td>2020-08-15</td><td>25m 59s</td></tr>
 <tr><td></td><td>ub-backup</td><td>2020-09-04</td><td>20m 30s</td></tr>
 <tr><td></td><td>ub-backup</td><td>2020-09-07</td><td>22m 31s</td></tr>
 </table>
 
-## Ausgewählte OCR-D Testläufe
+## Selected OCR-D test runs
 
-2020-01-23
-urn:nbn:de:0220-gd-15345298
+Unless otherwise noted all books are from UB Mannheim.
+
+### [urn:nbn:de:0220-gd-15345298](urn:nbn:de:0220-gd-15345298) (GEI)
 Fibel oder erstes Lesebuch für Elementarschulen, 1860, Fraktur und Schreibschrift
-ub-backup
-make
+Tested 2020-01-23 on ub-backup with ocrd-make, not successful.
 
+### urn:nbn:de:bsz:180-digad-8419
+### urn:nbn:de:bsz:180-digad-10044
+Melanchthon, Philipp. Philippi Melanchthonis De Rhetorica Libri Tres. Köln 1523
+
+`ocrd process 'tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page' 'tesserocr-segment-region -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG-REG' 's
+egment-repair -I OCR-D-SEG-REG -O OCR-D-SEG-REPAIR -P plausibilize true' 'cis-ocropy-deskew -I OCR-D-SEG-REPAIR -O OCR-D-SEG-REG-DESKEW -P level-of-operation region' 'cis-ocropy-cli
+p -I OCR-D-SEG-REG-DESKEW -O OCR-D-SEG-REG-DESKEW-CLIP -P level-of-operation region' 'tesserocr-segment-line -I OCR-D-SEG-REG-DESKEW-CLIP -O OCR-D-SEG-LINE' 'tesserocr-recognize -I 
+OCR-D-SEG-LINE -O OCR-D-OCR-TESS -P model Fraktur_50000000.334_450937' 'fileformat-transform -I OCR-D-OCR-TESS -O FULLTEXT -P from-to "page alto"' 'fileformat-transform -I OCR-D-OCR
+-TESS -O OCR-D-OCR-TEXT -P from-to "page text"'`
+
+First test aborted in tesserocr-deskew. Passed after fixing software regressions.
+
+129 pages processed with fixed processors:
+
+<pre>
+processor                t m:s
+tesserocr-deskew           2:44
+tesserocr-segment-region   1:24
+segment-repair             0:01
+cis-ocropy-deskew          6:57
+cis-ocropy-clip            0:36
+tesserocr-segment-line     1:30
+tesserocr-recognize        8:45
+fileformat-transform       6:34
+fileformat-transform       4:53
+total                     33:24
+</pre>
+
+### urn:nbn:de:bsz:180-digad-22977
+### urn:nbn:de:bsz:180-digad-35210
