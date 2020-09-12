@@ -6,21 +6,22 @@ Welcome to the ocrd_all wiki!
 
 #### digi
 
-Virtual machine, Intel(R) Xeon(R) CPU E5-2609 0 @ 2.40GHz, 6 cores, 12 GiB RAM
+Virtual machine, Intel(R) Xeon(R) CPU E5-2609 0 @ 2.40GHz, 6 cores, 12 GiB RAM, Debian stretch
 
 #### ub-backup
 
-Server, Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz, 16 cores / 32 threads, 65 GiB RAM
+Server, Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz, 16 cores / 32 threads, 65 GiB RAM, Debian buster
 
 ### Build time
 
 Duration of single threaded build `make all`.
 
 <table>
-<th>make all<td>host</td><td>date</td><td>duration</td></th>
-<tr><td></td><td>ub-backup</td><td>2020-08-15</td><td>25m 59s</td></tr>
-<tr><td></td><td>ub-backup</td><td>2020-09-04</td><td>20m 30s</td></tr>
-<tr><td></td><td>ub-backup</td><td>2020-09-07</td><td>22m 31s</td></tr>
+<th>make all<td>host</td><td>date</td><td>duration</td><td>notes</td></th>
+<tr><td></td><td>digi</td><td>2020-09-06</td><td>29m 24s</td><td>partial build because of missing scikit-image</td></tr>
+<tr><td></td><td>ub-backup</td><td>2020-08-15</td><td>25m 59s</td><td></td></tr>
+<tr><td></td><td>ub-backup</td><td>2020-09-04</td><td>20m 30s</td><td></td></tr>
+<tr><td></td><td>ub-backup</td><td>2020-09-07</td><td>22m 31s</td><td></td></tr>
 </table>
 
 ## Selected OCR-D test runs
