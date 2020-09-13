@@ -33,8 +33,11 @@ Duration of single threaded build `make all`.
 
 Unless otherwise noted all books are from UB Mannheim.
 
-### urn:nbn:&ZeroWidthSpace;de:0220-gd-15345298 (GEI)
-_Fibel oder erstes Lesebuch für Elementarschulen_. 1860. Fraktur und Schreibschrift
+### urn:nbn:&ZeroWidthSpace;de:0220-gd-15345368 (Georg-Eckert-Institut)
+[Mundt, Johann Büscher, Peter Joseph. _Fibel oder erstes Lesebuch für Elementarschulen_. Köln 1860](http://gei-digital.gei.de/viewer/resolver?urn=urn%3Anbn%3Ade%3A0220-gd-15345368)
+
+Fraktur und handwritten fonts.
+
 Tested 2020-01-23 on ub-backup with ocrd-make, not successful.
 
 44 pages processed on bss11, failed because of regression (https://github.com/OCR-D/ocrd_tesserocr/issues/149):
