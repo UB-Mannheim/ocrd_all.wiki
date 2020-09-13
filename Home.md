@@ -38,6 +38,7 @@ _Fibel oder erstes Lesebuch für Elementarschulen_. 1860. Fraktur und Schreibsch
 Tested 2020-01-23 on ub-backup with ocrd-make, not successful.
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-8419
+[Münster, Sebastian. _Fürmalung und künstlich Beschreibung der Horologien_. Basel 1537](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-8419)
 
 172 pages processed on digi, failed because of regression:
 
@@ -120,7 +121,7 @@ total                     37:21
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-10044
-Melanchthon, Philipp. _Philippi Melanchthonis De Rhetorica Libri Tres_. Köln 1523
+[Melanchthon, Philipp. _Philippi Melanchthonis De Rhetorica Libri Tres_. Köln 1523](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-10044)
 
 `ocrd process 'tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page' 'tesserocr-segment-region -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG-REG' 's
 egment-repair -I OCR-D-SEG-REG -O OCR-D-SEG-REPAIR -P plausibilize true' 'cis-ocropy-deskew -I OCR-D-SEG-REPAIR -O OCR-D-SEG-REG-DESKEW -P level-of-operation region' 'cis-ocropy-cli
@@ -224,8 +225,7 @@ total                    117:52
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-22977
 
-Melanchthon, Philipp. _Philips Melanchtho[n] anweisung in die warhafftig haylig geschrifft gottes, allen Christglaubigen menschen ser dienstlich_. Augsburg 1523
-[online](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
+[Melanchthon, Philipp. _Philips Melanchtho[n] anweisung in die warhafftig haylig geschrifft gottes, allen Christglaubigen menschen ser dienstlich_. Augsburg 1523](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
 
 328 pages processed on ub-backup:
 
