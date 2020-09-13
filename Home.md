@@ -100,6 +100,25 @@ cis-ocropy-clip            0:42
 tesserocr-segment-line  aborted
 total                     35:35
 </pre>
+
+172 pages processed on bss11:
+
+<pre>
+processor                t m:s
+olena-binarize             6:36
+anybaseocr-crop            3:36
+olena-binarize             8:04
+cis-ocropy-denoise         0:45
+tesserocr-deskew           2:48
+tesserocr-segment-region   1:22
+segment-repair             0:02
+cis-ocropy-deskew          3:48
+cis-ocropy-clip            0:33
+tesserocr-segment-line     1:18
+tesserocr-recognize        8:29
+total                     37:21
+</pre>
+
 ### urn:nbn:de:bsz:180-digad-10044
 Melanchthon, Philipp. _Philippi Melanchthonis De Rhetorica Libri Tres_. Köln 1523
 
