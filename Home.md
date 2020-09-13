@@ -42,6 +42,7 @@ Tested 2020-01-23 on ub-backup with ocrd-make, not successful.
 
 44 pages processed on bss11, failed because of regression (https://github.com/OCR-D/ocrd_tesserocr/issues/149):
 
+<pre>
 processor                t m:s
 olena-binarize             2:03
 anybaseocr-crop            0:06
