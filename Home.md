@@ -33,11 +33,11 @@ Duration of single threaded build `make all`.
 
 Unless otherwise noted all books are from UB Mannheim.
 
-### [urn:nbn:de:0220-gd-15345298](urn:nbn:de:0220-gd-15345298) (GEI)
+### urn:nbn:&ZeroWidthSpace;de:0220-gd-15345298 (GEI)
 _Fibel oder erstes Lesebuch für Elementarschulen_. 1860. Fraktur und Schreibschrift
 Tested 2020-01-23 on ub-backup with ocrd-make, not successful.
 
-### urn:nbn:de:bsz:180-digad-8419
+### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-8419
 
 172 pages processed on digi, failed because of regression:
 
@@ -119,7 +119,7 @@ tesserocr-recognize        8:29
 total                     37:21
 </pre>
 
-### urn:nbn:de:bsz:180-digad-10044
+### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-10044
 Melanchthon, Philipp. _Philippi Melanchthonis De Rhetorica Libri Tres_. Köln 1523
 
 `ocrd process 'tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page' 'tesserocr-segment-region -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG-REG' 's
@@ -222,10 +222,10 @@ fileformat-transform       4:51
 total                    117:52
 </pre>
 
-### urn:nbn:de:bsz:180-digad-22977
+### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-22977
 
 Melanchthon, Philipp. _Philips Melanchtho[n] anweisung in die warhafftig haylig geschrifft gottes, allen Christglaubigen menschen ser dienstlich_. Augsburg 1523
-https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977
+[online](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
 
 328 pages processed on ub-backup:
 
@@ -237,10 +237,9 @@ tesserocr-recognize       39:52
 total                     39:52
 </pre>
 
-### urn:nbn:de:bsz:180-digad-35210
+### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-35210
 
-Münster, Sebastian. _Der Horologien Oder Sonnen vhren Künstliche Beschreibung_. Basel 1579
-https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-35210
+[Münster, Sebastian. _Der Horologien Oder Sonnen vhren Künstliche Beschreibung_. Basel 1579](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-35210)
 
 242 pages processed on ub-backup, failed because of regression:
 
