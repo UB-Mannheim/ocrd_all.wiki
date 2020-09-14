@@ -40,6 +40,8 @@ All timing were calculated using `ocrd-times` from https://github.com/UB-Mannhei
 ### urn:nbn:&ZeroWidthSpace;de:0220-gd-15345368 (Georg-Eckert-Institut)
 [Mundt, Johann Büscher, Peter Joseph. _Fibel oder erstes Lesebuch für Elementarschulen_. Köln 1860](http://gei-digital.gei.de/viewer/resolver?urn=urn%3Anbn%3Ade%3A0220-gd-15345368)
 
+See [urn:nbn:​de:0220-gd-15345368](https://github.com/UB-Mannheim/ocrd_all/wiki/urn:nbn:de:0220-gd-15345368).
+
 Fraktur und handwritten fonts.
 
 Tested 2020-01-23 on ub-backup with ocrd-make, not successful.
