@@ -57,7 +57,7 @@ tesserocr-segment-line  aborted
 total                      5:40
 </pre>
 
-44 pages processed on bss11, failed:
+44 pages processed on bss11, failed (see https://github.com/OCR-D/ocrd_tesserocr/issues/153):
 
 <pre>
 processor                t m:s
