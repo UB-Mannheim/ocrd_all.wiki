@@ -57,6 +57,25 @@ tesserocr-segment-line  aborted
 total                      5:40
 </pre>
 
+44 pages processed on bss11, failed:
+
+<pre>
+processor                t m:s
+olena-binarize             1:43
+anybaseocr-crop            0:07
+olena-binarize             1:54
+cis-ocropy-denoise         0:06
+tesserocr-deskew           0:30
+tesserocr-segment-region   0:12
+segment-repair             0:00
+cis-ocropy-deskew          0:44
+cis-ocropy-clip            0:05
+tesserocr-segment-line     0:16
+tesserocr-recognize        1:20
+fileformat-transform    aborted
+total                      6:57
+</pre>
+
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-8419
 [Münster, Sebastian. _Fürmalung und künstlich Beschreibung der Horologien_. Basel 1537](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-8419)
 
