@@ -274,7 +274,7 @@ tesserocr-segment-region aborted
 total                     62:45
 </pre>
 
-242 pages processed on bss11:
+242 pages processed on bss11 (failed):
 
 <pre>
 processor                t m:s
@@ -284,4 +284,22 @@ olena-binarize            15:53
 cis-ocropy-denoise         2:56
 tesserocr-deskew           7:47
 tesserocr-segment-region aborted
+</pre>
+
+242 pages processed on bss11:
+
+<pre>
+processor                t m:s
+olena-binarize            13:09
+anybaseocr-crop            4:29
+olena-binarize            15:53
+cis-ocropy-denoise         2:56
+tesserocr-deskew           7:47
+tesserocr-segment-region   5:31
+segment-repair             0:04
+cis-ocropy-deskew         25:31
+cis-ocropy-clip            4:29
+tesserocr-segment-line     6:17
+tesserocr-recognize       24:53
+total                    110:59
 </pre>
