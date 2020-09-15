@@ -1,4 +1,10 @@
-Welcome to the ocrd_all wiki!
+# Welcome to the OCR-D Wiki of UB Mannheim!
+
+Here we document our OCR-D test results. 
+
+Links to similar documentation from others:
+
+* [UB Heidelberg](https://digi.ub.uni-heidelberg.de/cgi-bin/ocrd-compare-300dpi.cgi)
 
 ## Performance data
 
@@ -41,46 +47,6 @@ All timing were calculated using `ocrd-times` from https://github.com/UB-Mannhei
 [Mundt, Johann Büscher, Peter Joseph. _Fibel oder erstes Lesebuch für Elementarschulen_. Köln 1860](http://gei-digital.gei.de/viewer/resolver?urn=urn%3Anbn%3Ade%3A0220-gd-15345368)
 
 See [urn:nbn:​de:0220-gd-15345368](https://github.com/UB-Mannheim/ocrd_all/wiki/urn:nbn:de:0220-gd-15345368).
-
-Fraktur und handwritten fonts.
-
-Tested 2020-01-23 on ub-backup with ocrd-make, not successful.
-
-44 pages processed on bss11, failed because of regression (https://github.com/OCR-D/ocrd_tesserocr/issues/149):
-
-<pre>
-processor                t m:s
-olena-binarize             2:03
-anybaseocr-crop            0:06
-olena-binarize             1:54
-cis-ocropy-denoise         0:06
-tesserocr-deskew           0:30
-tesserocr-segment-region   0:12
-segment-repair             0:00
-cis-ocropy-deskew          0:44
-cis-ocropy-clip            0:05
-tesserocr-segment-line  aborted
-total                      5:40
-</pre>
-
-44 pages processed on bss11, failed (see https://github.com/OCR-D/ocrd_tesserocr/issues/153):
-
-<pre>
-processor                t m:s
-olena-binarize             1:43
-anybaseocr-crop            0:07
-olena-binarize             1:54
-cis-ocropy-denoise         0:06
-tesserocr-deskew           0:30
-tesserocr-segment-region   0:12
-segment-repair             0:00
-cis-ocropy-deskew          0:44
-cis-ocropy-clip            0:05
-tesserocr-segment-line     0:16
-tesserocr-recognize        1:20
-fileformat-transform    aborted
-total                      6:57
-</pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-8419
 [Münster, Sebastian. _Fürmalung und künstlich Beschreibung der Horologien_. Basel 1537](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-8419)
