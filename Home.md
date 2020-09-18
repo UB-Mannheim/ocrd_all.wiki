@@ -45,7 +45,7 @@ Unless otherwise noted all books are from UB Mannheim.
 
 The books were processed with `ocrd process` and workflows similar to the ones described [in the official documentation](https://ocr-d.de/en/workflows).
 
-All timing were calculated using `ocrd-times` from https://github.com/UB-Mannheim/ocrd_contrib_ubma.
+All timings were calculated using `ocrd-times` from https://github.com/UB-Mannheim/ocrd_contrib_ubma.
 
 ### urn:nbn:&ZeroWidthSpace;de:0220-gd-15345368 (Georg-Eckert-Institut)
 [Mundt, Johann Büscher, Peter Joseph. _Fibel oder erstes Lesebuch für Elementarschulen_. Köln 1860](http://gei-digital.gei.de/viewer/resolver?urn=urn%3Anbn%3Ade%3A0220-gd-15345368)
