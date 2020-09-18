@@ -49,7 +49,7 @@ ocrd process \
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-12053
-[Diéreville, N. de. _Relation du voyage du Port Royale de l'Acadie ou de la Nouvelle France_ Amsterdam 1710](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-1205)
+[Diéreville, N. de. _Relation du voyage du Port Royale de l'Acadie ou de la Nouvelle France_ Amsterdam 1710](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-12053)
 
 493 pages.
 
@@ -84,7 +84,7 @@ WER: 0.125    0.1328
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-22977
-[Melanchthon, Philipp. _Philips Melanchtho[n] anweisung in die warhafftig haylig geschrifft gottes, allen Christglaubigen menschen ser dienstlich_ Augsburg 1523](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
+[Melanchthon, Philipp. _Philips Melanchtho[n] anweisung in die warhafftig haylig geschrifft gottes, allen Christglaubigen menschen ser dienstlich_ Augsburg 1523](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
 
 329 pages.
 
@@ -120,7 +120,7 @@ WER: 0.0731   0.1553
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29628
-[_Vier bey diesem jetzigen Auffstande, deß gantzen heiligen Römischen Reichs hoch nothwendige Fragen und discurs .._  1621](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
+[_Vier bey diesem jetzigen Auffstande, deß gantzen heiligen Römischen Reichs hoch nothwendige Fragen und discurs .._  1621](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-29628)
 
 57 pages.
 
@@ -155,7 +155,7 @@ WER: 0.2472   0.2889
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29737
-[Vialart, Charles. _Tome 1, année 1624 - 1626 und tome 2, année 1627 - 1629_ Paris 1650](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-29737)
+[Vialart, Charles. _Tome 1, année 1624 - 1626 und tome 2, année 1627 - 1629_ Paris 1650](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-29737)
 
 785 pages.
 
@@ -190,7 +190,7 @@ WER: 0.9903   0.9968
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-31317
-[Kotzebue, August von. _Der Flußgott Niemen und Noch Jemand_ St. Petersburg 1813](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-31317)
+[Kotzebue, August von. _Der Flußgott Niemen und Noch Jemand_ St. Petersburg 1813](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-31317)
 
 24 pages.
 

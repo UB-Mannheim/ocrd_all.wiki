@@ -63,7 +63,7 @@ See [urn:nbn:​de:bsz:180-digad-8419](https://github.com/UB-Mannheim/ocrd_all/w
 See [urn:nbn:​de:bsz:180-digad-10044](https://github.com/UB-Mannheim/ocrd_all/wiki/urn:nbn:de:bsz:180-digad-10044).
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-12053
-[Diéreville, N. de. _Relation du voyage du Port Royale de l'Acadie ou de la Nouvelle France_ Amsterdam 1710](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-1205)
+[Diéreville, N. de. _Relation du voyage du Port Royale de l'Acadie ou de la Nouvelle France_. Amsterdam 1710](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-1205)
 
 See [urn:nbn:​de:bsz:180-digad-12053](https://github.com/UB-Mannheim/ocrd_all/wiki/Additional-results-with-accuracy#urnnbndebsz180-digad-12053).
 
@@ -74,17 +74,17 @@ See [urn:nbn:​de:bsz:180-digad-12053](https://github.com/UB-Mannheim/ocrd_all/
 See [urn:nbn:​de:bsz:180-digad-22977](https://github.com/UB-Mannheim/ocrd_all/wiki/urn:nbn:de:bsz:180-digad-22977).
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29628
-[_Vier bey diesem jetzigen Auffstande, deß gantzen heiligen Römischen Reichs hoch nothwendige Fragen und discurs .._  1621](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
+[_Vier bey diesem jetzigen Auffstande, deß gantzen heiligen Römischen Reichs hoch nothwendige Fragen und discurs ..._. 1621](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-29628)
 
 See [urn:nbn:​de:bsz:180-digad-29628](https://github.com/UB-Mannheim/ocrd_all/wiki/Additional-results-with-accuracy#urnnbndebsz180-digad-29628).
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29737
-[Vialart, Charles. _Tome 1, année 1624 - 1626 und tome 2, année 1627 - 1629_ Paris 1650](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-29737)
+[Vialart, Charles. _Tome 1, année 1624 - 1626 und tome 2, année 1627 - 1629_. Paris 1650](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-29737)
 
 See [urn:nbn:​de:bsz:180-digad-29737](https://github.com/UB-Mannheim/ocrd_all/wiki/Additional-results-with-accuracy#urnnbndebsz180-digad-29737).
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-31317
-[Kotzebue, August von. _Der Flußgott Niemen und Noch Jemand_ St. Petersburg 1813](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-31317)
+[Kotzebue, August von. _Der Flußgott Niemen und Noch Jemand_. St. Petersburg 1813](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-31317)
 
 See [urn:nbn:​de:bsz:180-digad-31317](https://github.com/UB-Mannheim/ocrd_all/wiki/Additional-results-with-accuracy#urnnbndebsz180-digad-31317).
 
