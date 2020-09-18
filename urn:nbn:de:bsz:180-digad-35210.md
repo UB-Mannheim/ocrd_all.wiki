@@ -4,7 +4,9 @@
 
 242 pages.
 
-### Tests
+### Test results
+
+Total processing time 28 s / page (on bss11)
 
 #### Processed on ub-backup, failed because of regression
 
