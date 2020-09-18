@@ -7,7 +7,7 @@
 
 The test used one of the recommended OCR-D workflows with tesseract-recognize and the Fraktur_50000000.334_450937 model.
 
-Total processing time ?? s / page
+Total processing time 13 s / page (on bss11)
 
 #### Processed on digi, failed because of regression
 
