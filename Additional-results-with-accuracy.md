@@ -15,6 +15,7 @@ The books were processed with `ocrd process` and workflows similar to the ones d
 All timing were calculated using `ocrd-times` from https://github.com/UB-Mannheim/ocrd_contrib_ubma.
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-12053
+[Diéreville, N. de. _Relation du voyage du Port Royale de l'Acadie ou de la Nouvelle France_ Amsterdam 1710](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-1205)
 
 493 pages processed on home workstation:
 
@@ -44,6 +45,7 @@ WER: 0.125
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-22977
+[Melanchthon, Philipp. _Philips Melanchtho[n] anweisung in die warhafftig haylig geschrifft gottes, allen Christglaubigen menschen ser dienstlich_ Augsburg 1523](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
 
 329 pages processed on home workstation:
 
@@ -74,6 +76,7 @@ WER: 0.0731
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29628
+[_Vier bey diesem jetzigen Auffstande, deß gantzen heiligen Römischen Reichs hoch nothwendige Fragen und discurs .._  1621](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
 
 57 pages processed on home workstation:
 
@@ -103,6 +106,7 @@ WER: 0.2472
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29737
+[Vialart, Charles. _Tome 1, année 1624 - 1626 und tome 2, année 1627 - 1629_ Paris 1650](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-29737)
 
 785 pages processed on home workstation:
 
@@ -132,6 +136,7 @@ WER: 0.9903
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-31317
+[Kotzebue, August von. _Der Flußgott Niemen und Noch Jemand_ St. Petersburg 1813](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-31317)
 
 24 pages processed on home workstation:
 
