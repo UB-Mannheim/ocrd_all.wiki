@@ -36,6 +36,13 @@ fileformat-transform      22:58
 total                    213:30
 </pre>
 
+Accuracy metrics with dinglehopper:
+
+<pre>
+CER: 0.0364
+WER: 0.125
+</pre>
+
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-22977
 
 329 pages processed on home workstation:
@@ -59,6 +66,13 @@ total                    201:21
 </pre>
 
 
+Accuracy metrics with dinglehopper:
+
+<pre>
+CER: 0.0156
+WER: 0.0731
+</pre>
+
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29628
 
 57 pages processed on home workstation:
@@ -79,6 +93,13 @@ tesserocr-recognize       18:27
 fileformat-transform       3:09
 fileformat-transform       2:19
 total                     44:25
+</pre>
+
+Accuracy metrics with dinglehopper:
+
+<pre>
+CER: 0.0837
+WER: 0.2472
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29737
@@ -103,6 +124,13 @@ fileformat-transform      35:23
 total                    394:55
 </pre>
 
+Accuracy metrics with dinglehopper:
+
+<pre>
+CER: 0.8881
+WER: 0.9903
+</pre>
+
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-31317
 
 24 pages processed on home workstation:
@@ -123,4 +151,11 @@ tesserocr-recognize        2:20
 fileformat-transform       1:23
 fileformat-transform       1:05
 total                      9:32
+</pre>
+
+Accuracy metrics with dinglehopper:
+
+<pre>
+CER: 0.0671
+WER: 0.1529
 </pre>
