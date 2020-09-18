@@ -14,6 +14,10 @@ The books were processed with `ocrd process` and workflows similar to the ones d
 
 All timing were calculated using `ocrd-times` from https://github.com/UB-Mannheim/ocrd_contrib_ubma.
 
+Workflow:  
+`ocrd process 'tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page' 'tesserocr-segment-region -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG-REG' 's egment-repair -I OCR-D-SEG-REG -O OCR-D-SEG-REPAIR -P plausibilize true' 'cis-ocropy-deskew -I OCR-D-SEG-REPAIR -O OCR-D-SEG-REG-DESKEW -P level-of-operation region' 'cis-ocropy-cli p -I OCR-D-SEG-REG-DESKEW -O OCR-D-SEG-REG-DESKEW-CLIP -P level-of-operation region' 'tesserocr-segment-line -I OCR-D-SEG-REG-DESKEW-CLIP -O OCR-D-SEG-LINE' 'tesserocr-recognize -I OCR-D-SEG-LINE -O OCR-D-OCR-TESS -P model Fraktur_50000000.502_198857.traineddata' 'fileformat-transform -I OCR-D-OCR-TESS -O FULLTEXT -P from-to "page alto"' 'fileformat-transform -I OCR-D-OCR -TESS -O OCR-D-OCR-TEXT -P from-to "page text"'`
+
+
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-12053
 [Diéreville, N. de. _Relation du voyage du Port Royale de l'Acadie ou de la Nouvelle France_ Amsterdam 1710](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-1205)
 
