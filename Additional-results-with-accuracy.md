@@ -17,11 +17,29 @@ All timing were calculated using `ocrd-times` from https://github.com/UB-Mannhei
 Workflow:  
 `ocrd process 'tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page' 'tesserocr-segment-region -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG-REG' 's egment-repair -I OCR-D-SEG-REG -O OCR-D-SEG-REPAIR -P plausibilize true' 'cis-ocropy-deskew -I OCR-D-SEG-REPAIR -O OCR-D-SEG-REG-DESKEW -P level-of-operation region' 'cis-ocropy-cli p -I OCR-D-SEG-REG-DESKEW -O OCR-D-SEG-REG-DESKEW-CLIP -P level-of-operation region' 'tesserocr-segment-line -I OCR-D-SEG-REG-DESKEW-CLIP -O OCR-D-SEG-LINE' 'tesserocr-recognize -I OCR-D-SEG-LINE -O OCR-D-OCR-TESS -P model Fraktur_50000000.502_198857.traineddata' 'fileformat-transform -I OCR-D-OCR-TESS -O FULLTEXT -P from-to "page alto"' 'fileformat-transform -I OCR-D-OCR -TESS -O OCR-D-OCR-TEXT -P from-to "page text"'`
 
+And the recommended Workflow:  
+`ocrd process \
+  "olena-binarize -I MAX -O OCR-D-BIN -P impl sauvola" \
+  "anybaseocr-crop -I OCR-D-BIN -O OCR-D-CROP" \
+  "olena-binarize -I OCR-D-CROP -O OCR-D-BIN2 -P impl kim" \
+  "cis-ocropy-denoise -I OCR-D-BIN2 -O OCR-D-BIN-DENOISE -P level-of-operation page" \
+  "tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page" \
+  "tesserocr-segment-region -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG-REG" \
+  "segment-repair -I OCR-D-SEG-REG -O OCR-D-SEG-REPAIR -P plausibilize true" \
+  "cis-ocropy-deskew -I OCR-D-SEG-REPAIR -O OCR-D-SEG-REG-DESKEW -P level-of-operation region" \
+  "cis-ocropy-clip -I OCR-D-SEG-REG-DESKEW -O OCR-D-SEG-REG-DESKEW-CLIP -P level-of-operation region" \
+  "tesserocr-segment-line -I OCR-D-SEG-REG-DESKEW-CLIP -O OCR-D-SEG-LINE" \
+  "segment-repair -I OCR-D-SEG-LINE -O OCR-D-SEG-REPAIR-LINE -P sanitize true" \
+  "cis-ocropy-dewarp -I OCR-D-SEG-REPAIR-LINE -O OCR-D-SEG-LINE-RESEG-DEWARP" \
+  "calamari-recognize -I OCR-D-SEG-LINE-RESEG-DEWARP -O OCR-D-OCR -P checkpoint /home/jkamlah/Documents/calamari-model/\*.ckpt.json" \
+  "fileformat-transform -I OCR-D-OCR -O OCR-D-OCR-ALTO -P from-to \"page alto\"" \
+  "fileformat-transform -I OCR-D-OCR -O OCR-D-OCR-TEXT -P from-to \"page text\" -P ext .txt"`
+
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-12053
 [Diéreville, N. de. _Relation du voyage du Port Royale de l'Acadie ou de la Nouvelle France_ Amsterdam 1710](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-1205)
 
-493 pages processed on home workstation:
+493 pages processed on home workstation with workflow settings, the timings of the recommended workflow are almost identical:
 
 <pre>
 processor                t m:s
@@ -44,14 +62,15 @@ total                    213:30
 Accuracy metrics with dinglehopper:
 
 <pre>
-CER: 0.0364
-WER: 0.125
+     workflow recommended workflow
+CER: 0.0364   0.0337
+WER: 0.125    0.1328
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-22977
 [Melanchthon, Philipp. _Philips Melanchtho[n] anweisung in die warhafftig haylig geschrifft gottes, allen Christglaubigen menschen ser dienstlich_ Augsburg 1523](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
 
-329 pages processed on home workstation:
+329 pages processed on home workstation with workflow settings, the timings of the recommended workflow are almost identical:
 
 <pre>
 processor                t m:s
@@ -75,14 +94,15 @@ total                    201:21
 Accuracy metrics with dinglehopper:
 
 <pre>
-CER: 0.0156
-WER: 0.0731
+     workflow recommended workflow
+CER: 0.0156   0.052
+WER: 0.0731   0.1553
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29628
 [_Vier bey diesem jetzigen Auffstande, deß gantzen heiligen Römischen Reichs hoch nothwendige Fragen und discurs .._  1621](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
 
-57 pages processed on home workstation:
+57 pages processed on home workstation with workflow settings, the timings of the recommended workflow are almost identical:
 
 <pre>
 processor                t m:s
@@ -105,14 +125,15 @@ total                     44:25
 Accuracy metrics with dinglehopper:
 
 <pre>
-CER: 0.0837
-WER: 0.2472
+     workflow recommended workflow
+CER: 0.0837   0.106
+WER: 0.2472   0.2889
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29737
 [Vialart, Charles. _Tome 1, année 1624 - 1626 und tome 2, année 1627 - 1629_ Paris 1650](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-29737)
 
-785 pages processed on home workstation:
+785 pages processed on home workstation with workflow settings, the timings of the recommended workflow are almost identical:
 
 <pre>
 processor                t m:s
@@ -135,14 +156,15 @@ total                    394:55
 Accuracy metrics with dinglehopper:
 
 <pre>
-CER: 0.8881
-WER: 0.9903
+     workflow recommended workflow
+CER: 0.8881   0.7991
+WER: 0.9903   0.9968
 </pre>
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-31317
 [Kotzebue, August von. _Der Flußgott Niemen und Noch Jemand_ St. Petersburg 1813](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-31317)
 
-24 pages processed on home workstation:
+24 pages processed on home workstation with workflow settings, the timings of the recommended workflow are almost identical:
 
 <pre>
 processor                t m:s
@@ -165,6 +187,7 @@ total                      9:32
 Accuracy metrics with dinglehopper:
 
 <pre>
-CER: 0.0671
-WER: 0.1529
+     workflow recommended workflow
+CER: 0.0671   0.0836
+WER: 0.1529   0.1656
 </pre>
