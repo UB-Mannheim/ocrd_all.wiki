@@ -4,7 +4,7 @@ Here we document our OCR-D test results.
 
 Links to similar documentation from others:
 
-* [UB Heidelberg](https://digi.ub.uni-heidelberg.de/cgi-bin/ocrd-compare-300dpi.cgi)
+* [UB Heidelberg](https://digi.ub.uni-heidelberg.de/cgi-bin/ocrd-compare-300dpi.cgi), [layout segmentation](https://digi.ub.uni-heidelberg.de/diglitData/v/ocrd-segmenter.pdf)
 
 ## Performance data
 
