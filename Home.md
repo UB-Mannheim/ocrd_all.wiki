@@ -22,6 +22,10 @@ Virtual machine, Intel(R) Xeon(R) CPU E5-2609 0 @ 2.40GHz, 6 cores, 12 GiB RAM, 
 
 Server, Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz, 16 cores / 32 threads, 65 GiB RAM, Debian buster
 
+#### Home workstation
+
+PC, AMD® Ryzen 7 1700x, 8 cores / 16 threads, 15,7 GiB, Graphics GeForce GTX 1060 6 GB / PCIe / SSE2, Ubuntu 20.04
+
 ### Build time
 
 Duration of single threaded build `make all`.
@@ -58,11 +62,31 @@ See [urn:nbn:​de:bsz:180-digad-8419](https://github.com/UB-Mannheim/ocrd_all/w
 
 See [urn:nbn:​de:bsz:180-digad-10044](https://github.com/UB-Mannheim/ocrd_all/wiki/urn:nbn:de:bsz:180-digad-10044).
 
+### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-12053
+[Diéreville, N. de. _Relation du voyage du Port Royale de l'Acadie ou de la Nouvelle France_ Amsterdam 1710](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-1205)
+
+See [urn:nbn:​de:bsz:180-digad-12053](https://github.com/UB-Mannheim/ocrd_all/wiki/Additional-results-with-accuracy#urnnbndebsz180-digad-12053).
+
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-22977
 
 [Melanchthon, Philipp. _Philips Melanchtho[n] anweisung in die warhafftig haylig geschrifft gottes, allen Christglaubigen menschen ser dienstlich_. Augsburg 1523](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
 
 See [urn:nbn:​de:bsz:180-digad-22977](https://github.com/UB-Mannheim/ocrd_all/wiki/urn:nbn:de:bsz:180-digad-22977).
+
+### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29628
+[_Vier bey diesem jetzigen Auffstande, deß gantzen heiligen Römischen Reichs hoch nothwendige Fragen und discurs .._  1621](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
+
+See [urn:nbn:​de:bsz:180-digad-29628](https://github.com/UB-Mannheim/ocrd_all/wiki/Additional-results-with-accuracy#urnnbndebsz180-digad-29628).
+
+### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-29737
+[Vialart, Charles. _Tome 1, année 1624 - 1626 und tome 2, année 1627 - 1629_ Paris 1650](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-29737)
+
+See [urn:nbn:​de:bsz:180-digad-29737](https://github.com/UB-Mannheim/ocrd_all/wiki/Additional-results-with-accuracy#urnnbndebsz180-digad-29737).
+
+### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-31317
+[Kotzebue, August von. _Der Flußgott Niemen und Noch Jemand_ St. Petersburg 1813](http://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-31317)
+
+See [urn:nbn:​de:bsz:180-digad-31317](https://github.com/UB-Mannheim/ocrd_all/wiki/Additional-results-with-accuracy#urnnbndebsz180-digad-31317).
 
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-35210
 
