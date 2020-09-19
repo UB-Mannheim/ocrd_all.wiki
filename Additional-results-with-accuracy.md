@@ -52,10 +52,14 @@ ocrd process \
   "fileformat-transform -I OCR-D-OCR -O OCR-D-OCR-TEXT -P from-to \"page text\" -P ext .txt"
 </pre>
 
+## Test results
+
 ### urn:nbn:&ZeroWidthSpace;de:bsz:180-digad-12053
 [Diéreville, N. de. _Relation du voyage du Port Royale de l'Acadie ou de la Nouvelle France_ Amsterdam 1710](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-12053)
 
 493 pages.
+
+Total processing time 26 s / page (on home workstation)
 
 #### Processed on home workstation with workflow settings
 
@@ -91,6 +95,8 @@ WER: 0.125    0.1328
 [Melanchthon, Philipp. _Philips Melanchtho[n] anweisung in die warhafftig haylig geschrifft gottes, allen Christglaubigen menschen ser dienstlich_ Augsburg 1523](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-22977)
 
 329 pages.
+
+Total processing time 37 s / page (on home workstation)
 
 #### Processed on home workstation with workflow settings
 
@@ -128,6 +134,8 @@ WER: 0.0731   0.1553
 
 57 pages.
 
+Total processing time 47 s / page (on home workstation)
+
 #### Processed on home workstation with workflow settings
 
 The timings of the recommended workflow are almost identical.
@@ -163,6 +171,8 @@ WER: 0.2472   0.2889
 
 785 pages.
 
+Total processing time 30 s / page (on home workstation)
+
 #### Processed on home workstation with workflow settings
 
 The timings of the recommended workflow are almost identical.
@@ -197,6 +207,8 @@ WER: 0.9903   0.9968
 [Kotzebue, August von. _Der Flußgott Niemen und Noch Jemand_ St. Petersburg 1813](https://digi.bib.uni-mannheim.de/urn/urn:nbn:de:bsz:180-digad-31317)
 
 24 pages.
+
+Total processing time 24 s / page (on home workstation)
 
 #### Processed on home workstation with workflow settings
 
