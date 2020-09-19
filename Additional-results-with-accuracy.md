@@ -29,7 +29,7 @@ ocrd process \
   'tesserocr-segment-line -I OCR-D-SEG-REG-DESKEW-CLIP -O OCR-D-SEG-LINE' \
   'tesserocr-recognize -I OCR-D-SEG-LINE -O OCR-D-OCR-TESS -P model Fraktur_50000000.502_198857.traineddata' \
   'fileformat-transform -I OCR-D-OCR-TESS -O FULLTEXT -P from-to "page alto"' \
-  'fileformat-transform -I OCR-D-OCR-TESS -O OCR-D-OCR-TEXT -P from-to "page text"'
+  'fileformat-transform -I OCR-D-OCR-TESS -O OCR-D-OCR-TEXT -P from-to "page text" -P ext .txt'
 </pre>
 
 And the recommended Workflow (using Calamari OCR):
