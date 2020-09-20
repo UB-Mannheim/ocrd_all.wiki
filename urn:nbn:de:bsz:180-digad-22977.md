@@ -31,3 +31,14 @@ tesserocr-segment-region   4:41
 segment-repair          aborted
 total                     52:18
 </pre>
+
+#### Processed on bss11 (2020-09-20)
+
+<pre>
+processor                t m:s
+tesserocr-segment-region  19:54
+tesserocr-recognize       27:40
+fileformat-transform      13:16
+fileformat-transform       9:27
+total                     70:17
+</pre>
