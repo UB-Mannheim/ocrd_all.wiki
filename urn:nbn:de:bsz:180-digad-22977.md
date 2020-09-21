@@ -6,6 +6,17 @@
 
 ### Tests
 
+#### OCR Accuracy of selected pages
+| page | CER | WER | GT | dinglehopper report |
+|---|---|---|---|---|
+| 055 | 12.9 % | 27.5 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/dh_055.html) |
+
+2 text lines missing form OCR result.
+
+OCR Software does not detect abbreviation sign for "der" ![Abbreviation sign der](https://ocr-d.de/gt//trans_documentation/images/F51B.png)
+Listed in [OCR-D Coordination Project Coding](https://ocr-d.de/gt//trans_documentation/ocr_d_koordinationsgremium_codierung.html).
+
+
 #### Processed on ub-backup
 
 <pre>
