@@ -8,6 +8,18 @@
 
 Total processing time 28 s / page (on bss11)
 
+OCR Accuracy of selected pages:
+| page | CER | WER | GT | dinglehopper report |
+|---|---|---|---|---|
+| 013 | 0.8 % |  3.5 % | [013](https://digi.bib.uni-mannheim.de/fileadmin/digi/1688775706/1688775706_0013.gt.txt) | [013](https://digi.bib.uni-mannheim.de/fileadmin/digi/1688775706/dh_0013.html) |
+| 125 | 2.7 % | 15.3 % | [125](https://digi.bib.uni-mannheim.de/fileadmin/digi/1688775706/1688775706_0125.gt.txt) | [125](https://digi.bib.uni-mannheim.de/fileadmin/digi/1688775706/dh_0125.html) |
+
+OCR Software always detects
+ů (LATIN SMALL LETTER U WITH RING ABOVE) for uͦ (SMALL LETTER U + U+0366 COMBINING LATIN SMALL LETTER O).
+
+OCR Software does not detect abbreviation sign for "der" ![Abbreviation sign der](https://ocr-d.de/gt//trans_documentation/images/F51B.png)
+Listed in [OCR-D Coordination Project Coding](https://ocr-d.de/gt//trans_documentation/ocr_d_koordinationsgremium_codierung.html).
+
 #### Processed on ub-backup, failed because of regression
 
 <pre>
