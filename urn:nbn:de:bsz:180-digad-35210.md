@@ -8,7 +8,7 @@
 
 Total processing time 28 s / page (on bss11)
 
-OCR Accuracy of selected pages:
+#### OCR Accuracy of selected pages
 | page | CER | WER | GT | dinglehopper report |
 |---|---|---|---|---|
 | 013 | 0.8 % |  3.5 % | [013](https://digi.bib.uni-mannheim.de/fileadmin/digi/1688775706/gt/1688775706_0013.gt.txt) | [013](https://digi.bib.uni-mannheim.de/fileadmin/digi/1688775706/dh_0013.html) |
