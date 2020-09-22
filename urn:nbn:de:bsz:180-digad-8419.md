@@ -9,6 +9,13 @@ The test used one of the recommended OCR-D workflows with tesseract-recognize an
 
 Total processing time 13 s / page (on bss11)
 
+#### OCR Accuracy of selected pages
+| page | CER | WER | GT | dinglehopper report |
+|---|---|---|---|---|
+| 014 |  2.4 % | 11.6 % | [014](http://digi.bib.uni-mannheim.de/fileadmin/vl/ubmadesb/66726/gt/66726_0014.gt.txt) | [014](http://digi.bib.uni-mannheim.de/fileadmin/vl/ubmadesb/66726/dh_014.html) |
+
+OCR Software detects ů (LATIN SMALL LETTER U WITH RING ABOVE) for uͦ (SMALL LETTER U + U+0366 COMBINING LATIN SMALL LETTER O).
+
 #### Processed on digi, failed because of regression
 
 <pre>
