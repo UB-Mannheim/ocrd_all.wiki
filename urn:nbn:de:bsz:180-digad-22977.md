@@ -13,8 +13,7 @@
 
 Layout problems like two missing text lines contribute to the low OCR result.
 
-OCR Software does not detect the glyph for "der" ![Abbreviation sign der](https://ocr-d.de/gt//trans_documentation/images/F51B.png)
-Listed in [OCR-D Coordination Project Coding](https://ocr-d.de/gt//trans_documentation/ocr_d_koordinationsgremium_codierung.html).
+OCR Software does not detect the glyph ![Abbreviation sign der](https://ocr-d.de/gt//trans_documentation/images/F51B.png) (_Abbreviation sign der_) listed in [OCR-D Coordination Project Coding](https://ocr-d.de/gt//trans_documentation/ocr_d_koordinationsgremium_codierung.html).
 
 
 #### Processed on ub-backup
