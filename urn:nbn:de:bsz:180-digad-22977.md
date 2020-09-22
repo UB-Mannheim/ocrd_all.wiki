@@ -9,7 +9,7 @@
 #### OCR Accuracy of selected pages
 | page | CER | WER | GT | dinglehopper report |
 |---|---|---|---|---|
-| 055 | 12.9 % | 27.5 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/dh_055.html) |
+| 055 | 12.9 % | 27.5 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/dh_055.html) |
 
 2 text lines missing form OCR result.
 
