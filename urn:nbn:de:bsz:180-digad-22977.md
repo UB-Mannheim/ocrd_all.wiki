@@ -10,6 +10,7 @@
 | page | CER | WER | GT | dinglehopper report |
 |---|---|---|---|---|
 | 055 | 12.9 % | 27.5 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/dh_055.html) |
+| 055 |  7.9 % | 17.2 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200923/report.html)
 
 Layout problems like two missing text lines contribute to the low OCR result.
 
@@ -51,4 +52,24 @@ tesserocr-recognize       27:40
 fileformat-transform      13:16
 fileformat-transform       9:27
 total                     70:17
+</pre>
+
+#### Processed on bss11 (2020-09-23)
+
+<pre>
+processor                t m:s
+olena-binarize            14:46
+anybaseocr-crop            3:16
+olena-binarize            19:16
+cis-ocropy-denoise         2:25
+tesserocr-deskew           7:47
+tesserocr-segment-region   4:43
+segment-repair             0:06
+cis-ocropy-deskew         27:55
+cis-ocropy-clip            1:31
+tesserocr-segment-line     5:29
+tesserocr-recognize       23:29
+fileformat-transform      14:55
+fileformat-transform      10:01
+total                    135:39
 </pre>
