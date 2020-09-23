@@ -16,6 +16,7 @@ Total processing time 13 s / page (on bss11)
 
 OCR Software detects ů (LATIN SMALL LETTER U WITH RING ABOVE) for uͦ (SMALL LETTER U + U+0366 COMBINING LATIN SMALL LETTER O).
 
+### Tests
 #### Processed on digi, failed because of regression
 
 <pre>
