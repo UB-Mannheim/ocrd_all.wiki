@@ -3,15 +3,27 @@
 
 129 pages.
 
-### Test script
+### Test results
+
+#### OCR Accuracy of selected pages
+| page | CER | WER | GT | dinglehopper report |
+|---|---|---|---|---|
+| 011 | 16.4 % | 27.8 % | [011](https://digi.bib.uni-mannheim.de/fileadmin/vl/ubmaweick/451435/gt/451435_011_459877.gt.withmarginalcolumn.txt) | [011](https://digi.bib.uni-mannheim.de/fileadmin/vl/ubmaweick/451435/dh_011.html) |
+| 027 |  5.7 % | 14.4 % | [027](https://digi.bib.uni-mannheim.de/fileadmin/vl/ubmaweick/451435/gt/451435_027_459893.gt.txt) | [027](https://digi.bib.uni-mannheim.de/fileadmin/vl/ubmaweick/451435/dh_027.html) |
+
+On page 11 OCR Software generates a deviating reading order for the marginal column.
+
+On page 27 (page with empty marginal column) one line is missing from OCR Result.
+
+
+### Tests
+#### Test script
 
 `ocrd process 'tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page' 'tesserocr-segment-region -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG-REG' 's
 egment-repair -I OCR-D-SEG-REG -O OCR-D-SEG-REPAIR -P plausibilize true' 'cis-ocropy-deskew -I OCR-D-SEG-REPAIR -O OCR-D-SEG-REG-DESKEW -P level-of-operation region' 'cis-ocropy-cli
 p -I OCR-D-SEG-REG-DESKEW -O OCR-D-SEG-REG-DESKEW-CLIP -P level-of-operation region' 'tesserocr-segment-line -I OCR-D-SEG-REG-DESKEW-CLIP -O OCR-D-SEG-LINE' 'tesserocr-recognize -I 
 OCR-D-SEG-LINE -O OCR-D-OCR-TESS -P model Fraktur_50000000.334_450937' 'fileformat-transform -I OCR-D-OCR-TESS -O FULLTEXT -P from-to "page alto"' 'fileformat-transform -I OCR-D-OCR
 -TESS -O OCR-D-OCR-TEXT -P from-to "page text"'`
-
-### Tests
 
 First test aborted in tesserocr-deskew. Passed after fixing software regressions.
 
