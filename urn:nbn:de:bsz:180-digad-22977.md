@@ -7,10 +7,10 @@
 ### Test Results
 
 #### OCR Accuracy of selected pages
-| page | CER | WER | GT | dinglehopper report |
-|---|---|---|---|---|
-| 055 | 12.9 % | 27.5 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/dh_055.html) |
-| 055 |  7.9 % | 17.2 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200923/report.html)
+| page | workflow | CER | WER | GT | dinglehopper report |
+|---|---|---|---|---|---|
+| 055 | 1 | 12.8 % | 26.6 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200918/dh_055_20200918.html) |
+| 055 | 2 |  7.4 % | 16.4 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200923/report2.html)
 
 Layout problems like two missing text lines contribute to the low OCR result.
 
@@ -54,7 +54,7 @@ fileformat-transform       9:27
 total                     70:17
 </pre>
 
-#### Processed on bss11 (2020-09-23)
+#### Processed on bss11, workflow 2 (2020-09-23)
 
 <pre>
 processor                t m:s
@@ -73,3 +73,40 @@ fileformat-transform      14:55
 fileformat-transform      10:01
 total                    135:39
 </pre>
+
+### Workflows
+### Workflow 1
+Based on recommended OCR-D workflow with tesseract-recognize and the Fraktur_50000000.334_450937 model.
+
+ocrd process \
+  "olena-binarize -I OCR-D-IMG -O OCR-D-BIN -P impl sauvola" \
+  "anybaseocr-crop -I OCR-D-BIN -O OCR-D-CROP" \
+  "olena-binarize -I OCR-D-CROP -O OCR-D-BIN2 -P impl kim" \
+  "cis-ocropy-denoise -I OCR-D-BIN2 -O OCR-D-BIN-DENOISE -P level-of-operation page" \
+  "tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page" \
+  "tesserocr-segment-region -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG-REG" \
+  "segment-repair -I OCR-D-SEG-REG -O OCR-D-SEG-REPAIR -P plausibilize true" \
+  "cis-ocropy-deskew -I OCR-D-SEG-REPAIR -O OCR-D-SEG-REG-DESKEW -P level-of-operation region" \
+  "cis-ocropy-clip -I OCR-D-SEG-REG-DESKEW -O OCR-D-SEG-REG-DESKEW-CLIP -P level-of-operation region" \
+  "tesserocr-segment-line -I OCR-D-SEG-REG-DESKEW-CLIP -O OCR-D-SEG-LINE" \
+  "tesserocr-recognize -I OCR-D-SEG-LINE -O OCR-D-OCR-TESS -P model Fraktur_50000000.334_450937" \
+  "fileformat-transform -I OCR-D-OCR-TESS -O OCR-D-OCR-ALTO -P from-to \"page alto\"" \
+  "fileformat-transform -I OCR-D-OCR-TESS -O OCR-D-OCR-TEXT -P from-to \"page text\""
+
+### Workflow 2
+Based on recommended OCR-D workflow with tesseract-recognize and the Fraktur_50000000.502_198857 model.
+
+`ocrd process \
+  "olena-binarize -I MAX -O OCR-D-BIN -P impl sauvola" \
+  "anybaseocr-crop -I OCR-D-BIN -O OCR-D-CROP" \
+  "olena-binarize -I OCR-D-CROP -O OCR-D-BIN2 -P impl kim" \
+  "cis-ocropy-denoise -I OCR-D-BIN2 -O OCR-D-BIN-DENOISE -P level-of-operation page" \
+  'tesserocr-deskew -I OCR-D-BIN-DENOISE -O OCR-D-BIN-DENOISE-DESKEW -P operation_level page' \
+  'tesserocr-segment-region -I OCR-D-BIN-DENOISE-DESKEW -O OCR-D-SEG-REG' \
+  'segment-repair -I OCR-D-SEG-REG -O OCR-D-SEG-REPAIR -P plausibilize true' \
+  'cis-ocropy-deskew -I OCR-D-SEG-REPAIR -O OCR-D-SEG-REG-DESKEW -P level-of-operation region' \
+  'cis-ocropy-clip -I OCR-D-SEG-REG-DESKEW -O OCR-D-SEG-REG-DESKEW-CLIP -P level-of-operation region' \
+  'tesserocr-segment-line -I OCR-D-SEG-REG-DESKEW-CLIP -O OCR-D-SEG-LINE' \
+  'tesserocr-recognize -I OCR-D-SEG-LINE -O OCR-D-OCR-TESS -P model fast/Fraktur_50000000.502_198857' \
+  'fileformat-transform -I OCR-D-OCR-TESS -O FULLTEXT2 -P from-to "page alto"' \
+  'fileformat-transform -I OCR-D-OCR-TESS -O OCR-D-OCR-TEXT -P from-to "page text" -P ext .txt'`
