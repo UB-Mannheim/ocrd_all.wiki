@@ -24,7 +24,7 @@ ocrd workspace -m 477429599.xml remove-group --recursive --force FULLTEXT
 ocrd workspace -m 477429599.xml bulk-add --regex '^.*/FILE_(?P<pageid>.*)_.*\.(?P<ext>[^\.]*)$' --file-id 'FILE_{{ pageid }}_ALTO' --page-id 'PHYS_{{ pageid }}' --file-grp FULLTEXT --mimetype text/xml --url 'alto/477429599_{{ pageid }}.{{ ext }}' FULLTEXT2/*.xml
 
 # Replace local file references for ALTO files by URLs.
-perl -pi- -e 's,LOCTYPE.*alto,LOCTYPE="URL" xlink:href="https://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200923/alto,' 477429599.xml
+perl -pi -e 's,LOCTYPE.*alto,LOCTYPE="URL" xlink:href="https://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200923/alto,' 477429599.xml
 </pre>
 
 The new METS file is available from https://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200923/477429599.xml and can be shown with the DFG Viewer at https://dfg-viewer.de/show?tx_dlf[id]=https%3A%2F%2Fdigi.bib.uni-mannheim.de%2Ffileadmin%2Fdigi%2F477429599%2Focrd-20200923%2F477429599.xml.
