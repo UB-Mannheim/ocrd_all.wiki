@@ -7,10 +7,10 @@
 ### Test Results
 
 #### OCR Accuracy of selected pages
-| page | workflow | CER | WER | GT | dinglehopper report |
-|---|---|---|---|---|---|
-| 055 | 1 | 12.8 % | 26.6 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200918/dh_055_20200918.html) |
-| 055 | 2 |  7.4 % | 16.4 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200923/report2.html)
+| page | workflow | ocr-d version |CER | WER | GT | dinglehopper report |
+|---|---|---|---|---|---|---|
+| 055 | 1 | git (2020-09-10) | 12.8 % | 26.6 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200918/dh_055_20200918.html) |
+| 055 | 2 | git (2020-09-23) |  7.4 % | 16.4 % | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/gt/477429599_0055.gt.txt) | [055](http://digi.bib.uni-mannheim.de/fileadmin/digi/477429599/ocrd-20200923/report2.html)
 
 Layout problems like two missing text lines contribute to the low OCR result.
 
