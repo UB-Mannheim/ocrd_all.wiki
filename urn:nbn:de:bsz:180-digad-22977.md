@@ -78,6 +78,7 @@ total                    135:39
 ### Workflow 1
 Based on recommended OCR-D workflow with tesseract-recognize and the Fraktur_50000000.334_450937 model.
 
+<pre>
 ocrd process \
   "olena-binarize -I OCR-D-IMG -O OCR-D-BIN -P impl sauvola" \
   "anybaseocr-crop -I OCR-D-BIN -O OCR-D-CROP" \
@@ -92,11 +93,13 @@ ocrd process \
   "tesserocr-recognize -I OCR-D-SEG-LINE -O OCR-D-OCR-TESS -P model Fraktur_50000000.334_450937" \
   "fileformat-transform -I OCR-D-OCR-TESS -O OCR-D-OCR-ALTO -P from-to \"page alto\"" \
   "fileformat-transform -I OCR-D-OCR-TESS -O OCR-D-OCR-TEXT -P from-to \"page text\""
+</pre>
 
 ### Workflow 2
 Based on recommended OCR-D workflow with tesseract-recognize and the Fraktur_50000000.502_198857 model.
 
-`ocrd process \
+<pre>
+ocrd process \
   "olena-binarize -I MAX -O OCR-D-BIN -P impl sauvola" \
   "anybaseocr-crop -I OCR-D-BIN -O OCR-D-CROP" \
   "olena-binarize -I OCR-D-CROP -O OCR-D-BIN2 -P impl kim" \
@@ -109,4 +112,5 @@ Based on recommended OCR-D workflow with tesseract-recognize and the Fraktur_500
   'tesserocr-segment-line -I OCR-D-SEG-REG-DESKEW-CLIP -O OCR-D-SEG-LINE' \
   'tesserocr-recognize -I OCR-D-SEG-LINE -O OCR-D-OCR-TESS -P model fast/Fraktur_50000000.502_198857' \
   'fileformat-transform -I OCR-D-OCR-TESS -O FULLTEXT2 -P from-to "page alto"' \
-  'fileformat-transform -I OCR-D-OCR-TESS -O OCR-D-OCR-TEXT -P from-to "page text" -P ext .txt'`
+  'fileformat-transform -I OCR-D-OCR-TESS -O OCR-D-OCR-TEXT -P from-to "page text" -P ext .txt'
+</pre>
