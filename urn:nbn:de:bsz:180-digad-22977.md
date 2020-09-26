@@ -74,6 +74,26 @@ fileformat-transform      10:01
 total                    135:39
 </pre>
 
+New test after installation of `intel-microcode` with kernel parameters from https://make-linux-fast-again.com/.
+
+<pre>
+processor                t m:s
+olena-binarize            15:04
+anybaseocr-crop            3:22
+olena-binarize            19:41
+cis-ocropy-denoise         2:37
+tesserocr-deskew           8:14
+tesserocr-segment-region   4:57
+segment-repair             0:07
+cis-ocropy-deskew         29:55
+cis-ocropy-clip            1:32
+tesserocr-segment-line     5:42
+tesserocr-recognize       24:30
+fileformat-transform      14:20
+fileformat-transform      10:05
+total                    140:06
+</pre>
+
 #### Processed on bss11, workflow 2 (2020-09-25)
 
 This new test run took longer, maybe because bss11 was rebooted after installation of `intel-microcode`.
