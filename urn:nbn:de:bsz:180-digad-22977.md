@@ -74,6 +74,47 @@ fileformat-transform      10:01
 total                    135:39
 </pre>
 
+#### Processed on bss11, workflow 2 (2020-09-25)
+
+This new test run took longer, maybe because bss11 was rebooted after installation of `intel-microcode`.
+
+<pre>
+processor                t m:s
+olena-binarize            15:31
+anybaseocr-crop            3:22
+olena-binarize            20:14
+cis-ocropy-denoise         2:37
+tesserocr-deskew           8:16
+tesserocr-segment-region   4:56
+segment-repair             0:06
+cis-ocropy-deskew         30:00
+cis-ocropy-clip            1:32
+tesserocr-segment-line     5:46
+tesserocr-recognize       24:45
+fileformat-transform      14:41
+fileformat-transform      10:23
+total                    142:09
+</pre>
+
+New test after reboot with kernel parameters from https://make-linux-fast-again.com/.
+
+processor                t m:s
+olena-binarize            15:07
+anybaseocr-crop            3:22
+olena-binarize            19:41
+cis-ocropy-denoise         2:38
+tesserocr-deskew           8:12
+tesserocr-segment-region   4:55
+segment-repair             0:06
+cis-ocropy-deskew         29:54
+cis-ocropy-clip            1:32
+tesserocr-segment-line     5:42
+tesserocr-recognize       24:34
+fileformat-transform      17:31
+fileformat-transform      10:05
+total                    143:19
+</pre>
+
 ### Workflows
 ### Workflow 1
 Based on recommended OCR-D workflow with tesseract-recognize and the Fraktur_50000000.334_450937 model.
