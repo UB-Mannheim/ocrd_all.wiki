@@ -98,6 +98,7 @@ total                    142:09
 
 New test after reboot with kernel parameters from https://make-linux-fast-again.com/.
 
+<pre>
 processor                t m:s
 olena-binarize            15:07
 anybaseocr-crop            3:22
