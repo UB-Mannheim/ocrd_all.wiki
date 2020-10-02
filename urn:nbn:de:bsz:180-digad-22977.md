@@ -136,6 +136,26 @@ fileformat-transform      10:05
 total                    143:19
 </pre>
 
+#### Processed on bss11, workflow 2 (2020-10-01)
+
+<pre>
+processor                t m:s
+olena-binarize            15:32
+anybaseocr-crop            3:21
+olena-binarize            19:44
+cis-ocropy-denoise         2:43
+tesserocr-deskew           8:04
+tesserocr-segment-region   4:56
+segment-repair             0:07
+cis-ocropy-deskew         30:12
+cis-ocropy-clip            1:35
+tesserocr-segment-line     5:47
+tesserocr-recognize       24:41
+fileformat-transform      14:29
+fileformat-transform      10:07
+total                    141:18
+</pre>
+
 ### Workflows
 ### Workflow 1
 Based on recommended OCR-D workflow with tesseract-recognize and the Fraktur_50000000.334_450937 model.
