@@ -6,6 +6,8 @@
 
 ### Test Results
 
+Total processing time from 13 s / page up to 26 s / page (depending on workflow)
+
 #### OCR Accuracy of selected pages
 | page | workflow | ocr-d version |CER | WER | GT | dinglehopper report |
 |---|---|---|---|---|---|---|
