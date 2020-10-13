@@ -22,6 +22,10 @@ Virtual machine, Intel(R) Xeon(R) CPU E5-2609 0 @ 2.40GHz, 6 cores, 12 GiB RAM, 
 
 Server, Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz, 16 cores / 32 threads, 65 GiB RAM, Debian buster
 
+#### ubnote19
+
+Notebook, Fujitsu Lifebook U7410 ([bwNotebook](https://www.bw-pc.uni-freiburg.de/bwnotebook)), Intel(R) Core i5-10310U CPU @ 1.70GHz, 4 cores / 8 threads, 8 GiB, Linux Mint
+
 #### Home workstation
 
 PC, AMD® Ryzen 7 1700x, 8 cores / 16 threads, 15,7 GiB, Graphics GeForce GTX 1060 6 GB / PCIe / SSE2, Ubuntu 20.04
@@ -41,7 +45,7 @@ Duration of single threaded build `make all`.
 <tr><td></td><td>ub-backup</td><td>2020-08-15</td><td>25m 59s</td><td></td></tr>
 <tr><td></td><td>ub-backup</td><td>2020-09-04</td><td>20m 30s</td><td></td></tr>
 <tr><td></td><td>ub-backup</td><td>2020-09-07</td><td>22m 31s</td><td></td></tr>
-</table>
+<tr><td></td><td>ubnote19</td><td>2020-10-13</td><td>2m 20s</td><td>installation of submodules</td></tr></table>
 
 ## Selected OCR-D test runs
 
