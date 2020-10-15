@@ -162,6 +162,29 @@ Another run of tesserocr-recognize had a nearly identical time 24:46 (real 1485.
 
 Using the same Tesseract model with parameter `tessedit_do_invert=0` reduces the time significantly to 21:46 (real 1306.73, user 1919.40, sys 1670.34). Normally Tesseract tries the text recognition a 2nd time on an inverted image. The new model disables this additional step which is not needed for most texts as inverted text is rather rare. More runs with the same model gave 22:03 (real 1323.29, user 1937.10, sys 1678.44) / (0avgtext+0avgdata 332188maxresident)k / 680inputs+67880outputs (5major+632630minor)pagefaults 0swaps.
 
+#### Processed on ubnote19, workflow 2 (2020-10-15)
+
+<pre>
+processor                t m:s
+olena-binarize            15:27
+anybaseocr-crop            3:22
+olena-binarize            19:16
+cis-ocropy-denoise         2:45
+tesserocr-deskew           7:40
+tesserocr-segment-region   4:29
+segment-repair             0:07
+cis-ocropy-deskew         30:32
+cis-ocropy-clip            1:22 (with local crash fix)
+tesserocr-segment-line     5:01
+tesserocr-recognize       21:28
+fileformat-transform      14:47
+fileformat-transform      10:13
+total                    136:29
+
+8277.95user 366.57system 2:16:40elapsed 105%CPU (0avgtext+0avgdata 679116maxresident)k
+92256inputs+7192952outputs (253major+224298671minor)pagefaults 0swaps
+</pre>
+
 ### Workflows
 ### Workflow 1
 Based on recommended OCR-D workflow with tesseract-recognize and the Fraktur_50000000.334_450937 model.
