@@ -24,7 +24,7 @@ Server, Intel(R) Xeon(R) CPU E5-2620 v4 @ 2.10GHz, 16 cores / 32 threads, 65 GiB
 
 #### ubnote19
 
-Notebook, Fujitsu Lifebook U7410 ([bwNotebook](https://www.bw-pc.uni-freiburg.de/bwnotebook)), Intel(R) Core i5-10310U CPU @ 1.70GHz, 4 cores / 8 threads, 8 GiB, Linux Mint
+Notebook, Fujitsu Lifebook U7410 ([bwNotebook](https://www.bw-pc.uni-freiburg.de/bwnotebook)), Intel(R) Core i5-10310U CPU @ 1.70GHz, 4 cores / 8 threads, 8 GiB, Linux Mint 20 (Ulyana)
 
 #### Home workstation
 
