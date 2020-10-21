@@ -162,6 +162,13 @@ Another run of tesserocr-recognize had a nearly identical time 24:46 (real 1485.
 
 Using the same Tesseract model with parameter `tessedit_do_invert=0` reduces the time significantly to 21:46 (real 1306.73, user 1919.40, sys 1670.34). Normally Tesseract tries the text recognition a 2nd time on an inverted image. The new model disables this additional step which is not needed for most texts as inverted text is rather rare. More runs with the same model gave 22:03 (real 1323.29, user 1937.10, sys 1678.44) / (0avgtext+0avgdata 332188maxresident)k / 680inputs+67880outputs (5major+632630minor)pagefaults 0swaps.
 
+#### Processed on bss11, workflow 2 (2020-10-21)
+
+<pre>
+processor                t m:s
+tesserocr-recognize       23:35 (latest tesseract with improved code)
+</pre>
+
 #### Processed on ubnote19, workflow 2 (2020-10-15)
 
 <pre>
