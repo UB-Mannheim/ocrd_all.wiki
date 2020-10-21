@@ -48,6 +48,7 @@ Duration of single threaded build `make all`.
 <tr><td></td><td>ub-backup</td><td>2020-09-07</td><td>22m 31s</td><td></td></tr>
 <tr><td></td><td>ubnote19</td><td>2020-10-13</td><td>2m 20s</td><td>installation of submodules</td></tr>
 <tr><td></td><td>ubnote19</td><td>2020-10-13</td><td>18m 46s</td><td>uses locally built python-3.7, submodules were up-to-date</td></tr>
+<tr><td></td><td>ubnote19</td><td>2020-10-21</td><td>19m 03s</td><td>uses locally built python-3.7, submodules were up-to-date</td></tr>
 </table>
 
 ## Selected OCR-D test runs
