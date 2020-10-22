@@ -192,6 +192,31 @@ total                    136:29
 92256inputs+7192952outputs (253major+224298671minor)pagefaults 0swaps
 </pre>
 
+#### Processed on ubnote19, workflow 2 (2020-10-21)
+
+This test was done with new Tesseract code which improved the speed by about 2.4 %.
+
+<pre>
+processor                t m:s
+olena-binarize            15:23
+anybaseocr-crop            3:17
+olena-binarize            19:15
+cis-ocropy-denoise         2:45
+tesserocr-deskew           7:40
+tesserocr-segment-region   4:30
+segment-repair             0:08
+cis-ocropy-deskew         30:40
+cis-ocropy-clip            1:22
+tesserocr-segment-line     5:05
+tesserocr-recognize       20:58
+fileformat-transform      14:32
+fileformat-transform      10:12
+total                    135:47
+
+8246.26user 363.71system 2:15:59elapsed 105%CPU (0avgtext+0avgdata 676256maxresident)k
+89080inputs+7195304outputs (250major+224578482minor)pagefaults 0swaps
+</pre>
+
 ### Workflows
 ### Workflow 1
 Based on recommended OCR-D workflow with tesseract-recognize and the Fraktur_50000000.334_450937 model.
