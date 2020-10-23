@@ -169,6 +169,29 @@ processor                t m:s
 tesserocr-recognize       23:35 (latest tesseract with improved code)
 </pre>
 
+#### Processed on ub-backup, workflow 2 (2020-10-22)
+
+<pre>
+processor                t m:s
+olena-binarize            21:08
+anybaseocr-crop            4:14
+olena-binarize            23:58
+cis-ocropy-denoise         3:36
+tesserocr-deskew           9:32
+tesserocr-segment-region   5:46
+segment-repair             0:07
+cis-ocropy-deskew         36:43
+cis-ocropy-clip            1:47
+tesserocr-segment-line     6:14
+tesserocr-recognize       27:08
+fileformat-transform      17:41
+fileformat-transform      13:05
+total                    170:59
+
+11066.29user 777.63system 2:51:14elapsed 115%CPU (0avgtext+0avgdata 682108maxresident)k
+1503688inputs+7183400outputs (1934major+203548519minor)pagefaults 0swaps
+</pre>
+
 #### Processed on ubnote19, workflow 2 (2020-10-15)
 
 <pre>
