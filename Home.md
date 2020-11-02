@@ -42,6 +42,7 @@ Duration of single threaded build `make all`.
 <tr><td></td><td>bss11</td><td>2020-09-25</td><td>19m 02s</td><td>uses locally built python-3.7, submodules were up-to-date</td></tr>
 <tr><td></td><td>bss11</td><td>2020-10-01</td><td>18m 41s</td><td>uses locally built python-3.7, submodules were up-to-date</td></tr>
 <tr><td></td><td>bss11</td><td>2020-10-21</td><td>21m 23s</td><td>uses locally built python-3.7, submodules were up-to-date</td></tr>
+<tr><td></td><td>bss11</td><td>2020-11-01</td><td>23m 46s</td><td>uses locally built python-3.7, submodules were up-to-date</td></tr>
 <tr><td></td><td>digi</td><td>2020-09-06</td><td>29m 24s</td><td>partial build because of missing scikit-image</td></tr>
 <tr><td></td><td>ub-backup</td><td>2020-08-15</td><td>25m 59s</td><td></td></tr>
 <tr><td></td><td>ub-backup</td><td>2020-09-04</td><td>20m 30s</td><td></td></tr>
