@@ -21,3 +21,7 @@ OCR-D mit `ocrd_all` unter Nutzung eines CPU Cores in 20 Minuten. Das entspricht
 Single threaded bringt der neue Server offenbar keinen Gewinn an Performance.
 
 OCR-D single threaded auf das Buch mit 329 Seiten in 2h 26min.
+
+### 2020-12-14
+
+Server steht jetzt im Rechenzentrum, eingebaut in ein Serverrack.
