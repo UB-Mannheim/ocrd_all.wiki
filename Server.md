@@ -24,4 +24,4 @@ OCR-D single threaded auf das Buch mit 329 Seiten in 2h 26min.
 
 ### 2020-12-14
 
-Server steht jetzt im Rechenzentrum, eingebaut in ein Serverrack.
+Server steht jetzt im Rechenzentrum, eingebaut in ein Serverrack. Er ist redundant ans Netzwerk angeschlossen (2 x 1 GiB/s), ein dritter Netzwerkanschluss ist für Remote Diagnose. Wir müssen noch ausprobieren, wie damit Zugriff auf Keyboard / Maus / Monitor (KVM) funktioniert.
